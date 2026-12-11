@@ -89,13 +89,13 @@ cli-source = "ReVanced/revanced-cli"
 rv-brand = "ReVanced"
 
 [Twitter]
-enabled = false
-patches-source = "crimera/piko-newx"
+patches-source = "crimera/piko"
+patches-version = "dev"
 #cli-source = "MorpheApp/morphe-cli"
 rv-brand = "Piko"
 archive-dlurl = "https://archive.org/download/jhc-apks/apks/com.twitter.android"
 #version = "12.22.0-prod.01"
-version = "latest"
+#version = "latest"
 included-patches = "'NewX: Restore Twitter branding'"
 
 ## https://github.com/j-hc/revanced-magisk-module/issues/554
